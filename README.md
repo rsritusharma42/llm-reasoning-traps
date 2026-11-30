@@ -74,7 +74,7 @@ python -m evalharness run --data ../llm-reasoning-traps/data/problems.jsonl --ba
 
 ## How the problems were checked
 
-- Every reference answer was worked by hand, and the working is in `explanation`.
+- Every reference answer has its working shown in `explanation`.
 - The whole set scores 25/25 when the harness answers with the reference answers, so every
   reference answer passes its own grading rules.
 - Format items include a reference reply that obeys the rule, e.g. an ocean sentence with no letter "e".
